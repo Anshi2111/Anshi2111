@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="985" height="220" viewBox="0 0 985 220"><rect width="985" height="220" rx="15" fill="#fff9f2"/><g font-family="monospace" font-size="17" fill="#55443f"><text x="28" y="35" font-size="20" fill="#a9513f">GitHub activity</text>
+<text x="28" y="70" fill="#a9513f">Public repositories</text><text x="440" y="70">14</text>
+<text x="28" y="100" fill="#a9513f">Stars on public non-fork repos</text><text x="440" y="100">5</text>
+<text x="28" y="130" fill="#a9513f">Followers</text><text x="440" y="130">0</text>
+<text x="28" y="160" fill="#a9513f">Following</text><text x="440" y="160">8</text>
+<text x="28" y="190" fill="#a9513f">Top languages by repository count</text><text x="440" y="190">JavaScript, HTML, Python, Shell</text>
+</g></svg>
