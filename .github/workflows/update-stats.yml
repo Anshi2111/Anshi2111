@@ -1,10 +1,18 @@
 name: Update profile stats
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - generate_stats.py
+      - .github/workflows/update-stats.yml
   schedule:
     - cron: '30 0 * * *'
 permissions:
   contents: write
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -17,12 +25,17 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python generate_stats.py
+      - name: Generate Pac-Man
+        uses: abozanona/pacman-contribution-graph@70945878b1118303b37b88060fc7145e1a57d7b1
+        with:
+          github_user_name: ${{ github.repository_owner }}
       - name: Commit changes
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add stats_light.svg stats_dark.svg
+          git add stats_light.svg stats_dark.svg dist/pacman-contribution-graph.svg dist/pacman-contribution-graph-dark.svg
           if ! git diff --cached --quiet; then
-            git commit -m 'Update profile statistics'
+            git commit -m 'Update profile statistics and Pac-Man'
+            git pull --rebase
             git push
           fi
