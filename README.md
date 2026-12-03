@@ -18,3 +18,10 @@
   <source media="(prefers-color-scheme: dark)" srcset="./stats_dark.svg">
   <img src="./stats_light.svg" width="100%" alt="GitHub statistics">
 </picture>
+
+### Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dist/pacman-contribution-graph-dark.svg">
+  <img src="./dist/pacman-contribution-graph.svg" width="100%" alt="Animated Pac-Man contribution graph">
+</picture>
