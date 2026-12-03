@@ -14,8 +14,7 @@
 
 ### GitHub activity
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Anshi2111&show_icons=true&bg_color=fff9f2&title_color=a9513f&text_color=55443f&icon_color=a9513f)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Anshi2111&layout=compact&bg_color=fff9f2&title_color=a9513f&text_color=55443f)
-
-<!-- Add verified LinkedIn and deployed portfolio URLs here. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./stats_dark.svg">
+  <img src="./stats_light.svg" width="100%" alt="GitHub statistics">
+</picture>
